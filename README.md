@@ -1,5 +1,12 @@
 # ConsoleDeck
 
+> [!IMPORTANT]
+> **ConsoleDeck has a successor: [RustDeck](https://github.com/ignot0x/RustDeck).**
+> RustDeck is a rewrite in Rust with a new, modern UI and fixes for many ConsoleDeck bugs (volume jumps after reconnecting,
+> lost button presses, Discord reconnects, plain-text secrets, …). It uses the same serial protocol, so your existing
+> Arduino keeps working, and it imports your ConsoleDeck profiles and settings on first start.
+> New features and fixes will only land in RustDeck — [download the latest release](https://github.com/ignot0x/RustDeck/releases/latest).
+
 A physical macro deck powered by an Arduino — control media, apps, hotkeys, Discord, and Home Assistant from 9 configurable buttons and a rotary encoder.
 
 ---
